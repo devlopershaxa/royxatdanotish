@@ -124,7 +124,6 @@ def process_location_step(message):
     # Send confirmation to user
     confirmation_text = f"""
 ✅ Ro'yxatdan o'tish muvaffaqiyatli yakunlandi!
-
 Sizning ma'lumotlaringiz:
 👤 Ism-familya: {user_data[user_id]['name']}
 📞 Telefon: {user_data[user_id]['phone']}
@@ -202,4 +201,5 @@ if __name__ == "__main__":
     try:
         bot.polling(none_stop=True)
     except Exception as e:
+
         logger.error(f"Bot polling error: {e}")
